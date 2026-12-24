@@ -56,10 +56,3 @@ A estrutura de pacotes principal fica em `src/main/java/org/example`
    ``` bash
    mvn clean package ; mvn compile exec:java
    ```
-
-### Próximos passos e melhorias:
-
-#### Algumas ideias de evolução para as próximas versões:
-- Camada de API REST usando Spring Boot.
-- Testes unitários e de integração.
-- Tratamento mais robusto de erros e validações.
